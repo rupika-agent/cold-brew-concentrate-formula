@@ -4,6 +4,8 @@
 import os
 
 RECIPE = (
+    # 1:5 coffee-to-water concentrate (80g : 400g), coarse grind, 16h steep,
+    # 1:1 dilution; the secret leaves the bitter last drops behind.
     "Grind 80g coffee coarse like raw sugar. Add 400g cold water, stir, "
     "steep 16 hours in a jar. Filter twice, dilute 1:1. Secret: leave the "
     "last cloudy drops-they hold the bitterness."
